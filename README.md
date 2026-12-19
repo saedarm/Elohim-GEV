@@ -25,6 +25,15 @@ The project covers public geography and the site's documented history, including
 2. Imagery: 1990s USGS DOQQ for "then," 2023 NAIP (0.3 m) for "now," as two switchable layers. Older layers (1939/1964 OSU flights, CORONA, 1973 topo) need georeferencing in QGIS first.
 3. Buildings: traced by hand in Blender per era, exported as glTF. No public site plan exists, so building identities are interpretation.
 4. Viewer: a small CesiumJS page for the model; God's Eye View for Director camera tours.
+5. Video: export a Director tour's cameras with GEV's `tools/export-blender-camera.mjs` (camera-only `.usda`, opened by Blender's USD importer) and render the 1995 model along the same path.
+
+### God's Eye View features this project uses
+
+- **Data Library** (DATA LAYERS ▸ Browse data library): NAIP and USGS topo are built in. `data/annotations.geojson` can become a library `dataset` entry once it sits at a public URL.
+- **Director**: camera tours with data packs (GeoJSON, a PNG up to 4096 px draped at a set height, media). Use it for the 1995 DOQQ overlay.
+- **Blender camera export**: see `docs/BLENDER-CAMERAS.md` in the GEV repo. `--origin` takes WGS84 ellipsoid height; shots must stay within 100 km of it.
+- **MCP server**: `claude mcp add gods-eye-view -- node <path>/server/mcp/stdio.js --api-base http://localhost:4173`. `get_terrain_height` gives ground, geoid and ellipsoid heights for overlay and export heights.
+- Not supported in the UI: loading your own glTF or 3D Tiles, or time-stamped KML.
 
 Google Photorealistic 3D Tiles can't be cached or used to derive models, so they're a live backdrop only.
 
