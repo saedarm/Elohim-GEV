@@ -1,0 +1,6 @@
+data/raw/
+*.part
+*.tif
+*.tiff
+*.laz
+*.las

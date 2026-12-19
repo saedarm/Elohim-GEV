@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "elohim_city_annotations",
+  "_notes": "Site-level pins only. All Elohim City features share the 2020 census (GNIS 2806997) reference point, not a surveyed building location. No published site plan exists. tier = established | alleged | disputed.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-94.5151, 35.6455] },
+      "properties": {
+        "name": "Elohim City",
+        "tier": "established",
+        "precision": "site-level (census reference point)",
+        "date": "1973",
+        "summary": "Founded in 1973 by Robert G. Millar, a Canadian-born former Mennonite turned Christian Identity minister, with about 18 followers, mostly relatives. About 400 acres in Adair County in most reporting; 240 in a 1997 McVeigh defense filing. 2020 census: 45 residents.",
+        "sources": "https://en.wikipedia.org/wiki/Elohim_City,_Oklahoma ; https://adl.org/news/article/elohim-city"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-94.5151, 35.6455] },
+      "properties": {
+        "name": "Burial clearing (Snell, Millar)",
+        "tier": "established",
+        "precision": "site-level; exact spot not published",
+        "date": "1995-04-19",
+        "summary": "Richard Wayne Snell, a CSA member, was executed in Arkansas on April 19, 1995, the day of the bombing, and buried on the property. Robert Millar, his spiritual adviser, was buried there after his death in 2001.",
+        "sources": "https://www.nytimes.com/1995/05/20/us/oklahoma-city-building-was-target-of-plot-as-early-as-83-official-says.html ; https://flatlandkc.org/news-issues/changed-elohim-city-including-beliefs-residents/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-94.5151, 35.6455] },
+      "properties": {
+        "name": "Howe's claimed McVeigh sighting",
+        "tier": "alleged",
+        "precision": "site-level",
+        "date": "1994-07",
+        "summary": "At Terry Nichols's federal trial, ATF informant Carol Howe testified she believed she saw McVeigh at Elohim City in July 1994, walking with Andreas Strassmeir. Judge Matsch kept the testimony out of McVeigh's trial. Never corroborated.",
+        "sources": "https://law2.umkc.edu/faculty/projects/ftrials/mcveigh/howetestimony.html ; https://en.wikipedia.org/wiki/Carol_Howe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-94.5151, 35.6455] },
+      "properties": {
+        "name": "Compound involvement theories",
+        "tier": "disputed",
+        "precision": "site-level",
+        "date": "1996",
+        "summary": "Claims that Strassmeir was 'John Doe No. 2' or a government operative, and that the ATF had advance warning, come mainly from J.D. Cash's McCurtain Gazette reporting (1996-97) and later books. The December 1998 Oklahoma County grand jury found no evidence of compound involvement, prior federal knowledge, or a wider conspiracy.",
+        "sources": "https://www.cbsnews.com/news/bombing-conspiracy-discounted/ ; https://splcenter.org/fighting-hate/intelligence-report/1999/grand-jury-concludes-no-conspiracy-okc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-97.5171, 35.4730] },
+      "properties": {
+        "name": "Alfred P. Murrah Federal Building site",
+        "tier": "established",
+        "precision": "approximate (memorial site)",
+        "date": "1995-04-19",
+        "summary": "Bombed by Timothy McVeigh on April 19, 1995. Officials said in 1995 that CSA members had considered the building as a target as early as 1983. Now the Oklahoma City National Memorial.",
+        "sources": "https://www.nytimes.com/1995/05/20/us/oklahoma-city-building-was-target-of-plot-as-early-as-83-official-says.html"
+      }
+    }
+  ]
+}

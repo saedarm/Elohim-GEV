@@ -12,6 +12,12 @@ The project covers public geography and the site's documented history, including
 | `reports/Gods Eye View for Elohim City.md` | What God's Eye View can and can't do at this site, Google 3D Tiles terms, USGS LiDAR and imagery coverage, the Cesium ion + Blender pipeline, and the documented vs. disputed history |
 | `reports/Elohim City OSINT sources and tools.md` (+ `.docx`) | Older imagery back to 1939 (OSU flights, CORONA, 1973 topo, USDA, NHAP, Landsat), primary-document archives, Medium embed options, Cesium and QGIS add-ons, and a "start here" list |
 | `research-notes/` | The source notes behind each report, with inline citations |
+| `sources.md` | Every cited source in one list: official findings, reporting, advocacy archives (documents, not findings), geodata, tools |
+| `data/annotations.geojson` | Site-level pins tagged `established`, `alleged` or `disputed`, with summary and sources. Loads in God's Eye View (Tools ▸ Import) and in the viewer |
+| `data/timeline.json` | The same history as a TimelineJS timeline, grouped by tier |
+| `data/fetch.sh` | Downloads the USGS elevation tiles (2016 and 2022-23 LiDAR), the 1973 and 2022 topo maps, and with `--naip` the 2023 NAIP photo (~2 GB) into `data/raw/` |
+| `viewer/index.html` | CesiumJS page: custom terrain, a then/now imagery slider, and the pins. Settings in `viewer/config.js` |
+| `viewer/timeline.html` | Hosts the timeline so it has a URL to link or embed |
 
 ## Pipeline in short
 
@@ -21,3 +27,17 @@ The project covers public geography and the site's documented history, including
 4. Viewer: a small CesiumJS page for the model; God's Eye View for Director camera tours.
 
 Google Photorealistic 3D Tiles can't be cached or used to derive models, so they're a live backdrop only.
+
+## Running the viewer
+
+```bash
+bash data/fetch.sh               # elevation + topo maps into data/raw/
+python3 -m http.server 8000      # from the repo root
+# open http://localhost:8000/viewer/  and  http://localhost:8000/viewer/timeline.html
+```
+
+Without settings, the viewer shows OpenStreetMap on a flat globe with the pins. For the full version, upload the DEM and the two photos to Cesium ion, then put a URL-restricted ion token and the three asset IDs in `viewer/config.js`. Upload the DEM with the mean-sea-level height setting so pins and models don't float.
+
+The pins all sit on the 2020 census reference point because no public site plan exists. The camera opens at the scale of the hollow, not individual buildings.
+
+Medium can't run scripts, so link the viewer from the essay. Turning on GitHub Pages (Settings ▸ Pages ▸ `main`, root) gives both pages a public URL, which also makes the repo's contents public.

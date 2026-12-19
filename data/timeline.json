@@ -1,0 +1,193 @@
+{
+  "title": {
+    "text": {
+      "headline": "Elohim City and the Oklahoma City bombing",
+      "text": "<p>What's documented, what was alleged, and what was disputed. Groups: Established, Alleged, Disputed, Official findings.</p>"
+    }
+  },
+  "events": [
+    {
+      "start_date": {
+        "year": "1973",
+        "month": "11"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Robert Millar founds Elohim City",
+        "text": "<p>A Canadian-born former Mennonite turned Christian Identity minister settles in Adair County with about 18 followers, mostly relatives. <a href='https://adl.org/news/article/elohim-city'>ADL</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1983"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "CSA members consider the Murrah Building as a target",
+        "text": "<p>Per officials quoted in 1995. Richard Wayne Snell was a member of the CSA (the Covenant, the Sword and the Arm of the Lord). <a href='https://www.nytimes.com/1995/05/20/us/oklahoma-city-building-was-target-of-plot-as-early-as-83-official-says.html'>NYT, May 20, 1995</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1986"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Armed standoff over a custody order",
+        "text": "<p>Residents carrying semiautomatic weapons turn back officers trying to enforce a child custody order. <a href='https://adl.org/news/article/elohim-city'>ADL</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1994",
+        "month": "7"
+      },
+      "group": "Alleged",
+      "text": {
+        "headline": "Howe's claimed McVeigh sighting",
+        "text": "<p>Carol Howe later testified she believed she saw McVeigh at the compound, walking with Andreas Strassmeir. Kept out of McVeigh's trial; never corroborated. <a href='https://law2.umkc.edu/faculty/projects/ftrials/mcveigh/howetestimony.html'>Howe testimony</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1994",
+        "month": "8"
+      },
+      "end_date": {
+        "year": "1995",
+        "month": "3"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Carol Howe reports to the ATF",
+        "text": "<p>Paid informant CI-183, $120 a week, reporting on Elohim City. <a href='https://en.wikipedia.org/wiki/Carol_Howe'>Wikipedia</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1995",
+        "month": "4",
+        "day": "5"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "The call from Kingman",
+        "text": "<p>A call goes from McVeigh's Kingman, Arizona motel to Ryder Truck Rental, then about two minutes later to Elohim City. McVeigh later admitted he was trying to reach Strassmeir. <a href='https://famous-trials.com/oklacity/718-moreconspirators'>Famous Trials</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1995",
+        "month": "4",
+        "day": "19"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Bombing in Oklahoma City; Snell executed",
+        "text": "<p>McVeigh bombs the Murrah Federal Building. The same day, Snell is executed in Arkansas; he is buried at Elohim City.</p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1995",
+        "month": "5",
+        "day": "18"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Millar bans Howe",
+        "text": "<p>On suspicion she was an informant. <a href='https://en.wikipedia.org/wiki/Carol_Howe'>Wikipedia</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1996",
+        "month": "7",
+        "day": "14"
+      },
+      "group": "Disputed",
+      "text": {
+        "headline": "'FBI Says Strassmeir Was Government Operative'",
+        "text": "<p>J.D. Cash's McCurtain Gazette reporting pushes the theory that Strassmeir was an operative or John Doe No. 2. Advocacy reporting, not an official finding. <a href='https://libertarianinstitute.org/documents/1996_07_14-McCurtain_Gazette-FBI_Says_Strassmeir_Was_Government_Operative.pdf'>Archive copy</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1997",
+        "month": "8"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Howe acquitted in bomb-threat case",
+        "text": "<p>Her co-defendant James Viefhaus is convicted. <a href='https://en.wikipedia.org/wiki/Carol_Howe'>Wikipedia</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1997",
+        "month": "12",
+        "day": "10"
+      },
+      "group": "Alleged",
+      "text": {
+        "headline": "Howe testifies at the Nichols trial",
+        "text": "<p>The sighting claim enters the record here, after Judge Matsch kept it out of McVeigh's trial. <a href='https://law2.umkc.edu/faculty/projects/ftrials/mcveigh/howetestimony.html'>Transcript</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "1998",
+        "month": "12",
+        "day": "30"
+      },
+      "group": "Official findings",
+      "text": {
+        "headline": "Oklahoma County grand jury: no wider conspiracy",
+        "text": "<p>Finds no evidence of compound involvement, prior federal knowledge, or a second bomb. <a href='https://www.npr.org/1998/12/30/1032430/oklahoma-city-grand-jury'>NPR</a>, <a href='https://www.cbsnews.com/news/bombing-conspiracy-discounted/'>CBS News</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "2001",
+        "month": "5",
+        "day": "28"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Robert Millar dies",
+        "text": "<p>His son John takes over. <a href='https://splcenter.org/resources/reports/changing-guard'>SPLC</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "2002",
+        "month": "3"
+      },
+      "group": "Official findings",
+      "text": {
+        "headline": "DOJ Inspector General report",
+        "text": "<p>On the FBI's belated production of documents in the bombing case. <a href='https://oig.justice.gov/reports/investigation-belated-production-documents-oklahoma-city-bombing-case'>OIG</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "2012"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Gumbel and Charles: what the investigation missed",
+        "text": "<p>Documents real FBI and ATF failures without proving compound involvement. <a href='https://www.kirkusreviews.com/book-reviews/andrew-gumbel/oklahoma-city'>Kirkus</a></p>"
+      }
+    },
+    {
+      "start_date": {
+        "year": "2020"
+      },
+      "group": "Established",
+      "text": {
+        "headline": "Census counts 45 residents",
+        "text": "<p>Elohim City appears as a census-designated place for the first time. <a href='https://en.wikipedia.org/wiki/Elohim_City,_Oklahoma'>Wikipedia</a></p>"
+      }
+    }
+  ]
+}
