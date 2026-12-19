@@ -12,7 +12,6 @@ The project covers public geography and the site's documented history, including
 | `reports/Gods Eye View for Elohim City.md` | What God's Eye View can and can't do at this site, Google 3D Tiles terms, USGS LiDAR and imagery coverage, the Cesium ion + Blender pipeline, and the documented vs. disputed history |
 | `reports/Elohim City OSINT sources and tools.md` (+ `.docx`) | Older imagery back to 1939 (OSU flights, CORONA, 1973 topo, USDA, NHAP, Landsat), primary-document archives, Medium embed options, Cesium and QGIS add-ons, and a "start here" list |
 | `research-notes/` | The source notes behind each report, with inline citations |
-| `scripts/md_tables_to_docx_fix.py` | Fixes tables in a pandoc-made .docx: borders, header shading, fixed widths, US Letter page |
 
 ## Pipeline in short
 
@@ -22,13 +21,3 @@ The project covers public geography and the site's documented history, including
 4. Viewer: a small CesiumJS page for the model; God's Eye View for Director camera tours.
 
 Google Photorealistic 3D Tiles can't be cached or used to derive models, so they're a live backdrop only.
-
-## Rebuilding the Word file
-
-```bash
-pandoc "reports/Elohim City OSINT sources and tools.md" \
-  -f markdown-tex_math_dollars-tex_math_single_backslash -o raw.docx
-python3 scripts/md_tables_to_docx_fix.py raw.docx "reports/Elohim City OSINT sources and tools.docx"
-```
-
-The script's column widths are set for this report's two tables.
