@@ -40,4 +40,4 @@ Without settings, the viewer shows OpenStreetMap on a flat globe with the pins. 
 
 The pins all sit on the 2020 census reference point because no public site plan exists. The camera opens at the scale of the hollow, not individual buildings.
 
-Medium can't run scripts, so link the viewer from the essay. Turning on GitHub Pages (Settings ▸ Pages ▸ `main`, root) gives both pages a public URL, which also makes the repo's contents public.
+Medium can't run scripts, so link the viewer from the essay. Turning on GitHub Pages (Settings ▸ Pages ▸ `main`, root) gives both pages a public URL. On a free GitHub plan, Pages only works on a public repo.
